@@ -1,3 +1,7 @@
+<!-- retired-notice:start -->
+> **Archived.** No longer maintained; kept public for reference.
+<!-- retired-notice:end -->
+
 # Cupcake MCP Server + Wasmer
 
 This example shows how to run a **Model Context Protocol (MCP) server** for ChatGPT on **Wasmer Edge**.
